@@ -1,0 +1,152 @@
+[
+  {
+    "Name": "DIST_FarewayCommons",
+    "DistrictName": "Fareway Commons",
+    "Blurb": "Fare disputes are settled here, loudly, per municipal custom."
+  },
+  {
+    "Name": "DIST_TransferSquare",
+    "DistrictName": "Transfer Square",
+    "Blurb": "Named for the transfer slip the original town charter was written on."
+  },
+  {
+    "Name": "DIST_LedgerDistrict",
+    "DistrictName": "Ledger District",
+    "Blurb": "Home to the repair budget, a completely different line item from bridges."
+  },
+  {
+    "Name": "DIST_QuorumCorner",
+    "DistrictName": "Quorum Corner",
+    "Blurb": "Site of monthly council meetings. Quorum last recorded in 2004."
+  },
+  {
+    "Name": "DIST_ShredderRow",
+    "DistrictName": "Shredder Row",
+    "Blurb": "Shared by the Mayor's Office and the Transit Authority. And the shredder."
+  },
+  {
+    "Name": "DIST_LaunchBlock",
+    "DistrictName": "Launch Block",
+    "Blurb": "Qualifies for the launch-zone tax incentive under city code."
+  },
+  {
+    "Name": "DIST_InsuranceAlley",
+    "DistrictName": "Insurance Alley",
+    "Blurb": "Home of the bus company's insurance provider, the town's second employer."
+  },
+  {
+    "Name": "DIST_PigeonPlaza",
+    "DistrictName": "Pigeon Plaza",
+    "Blurb": "Roosting site of the town's unofficial state bird. Flinches on schedule."
+  },
+  {
+    "Name": "DIST_CorrectionRow",
+    "DistrictName": "Correction Row",
+    "Blurb": "Printing address of the Fairweather Fare-well. Corrections only."
+  },
+  {
+    "Name": "DIST_DetourHeights",
+    "DistrictName": "Detour Heights",
+    "Blurb": "Marked for detour since the bridge collapsed. Still filed as temporary."
+  },
+  {
+    "Name": "DIST_OverpassCourt",
+    "DistrictName": "Overpass Court",
+    "Blurb": "Once bridged the ravine. Now catalogued in the debris field."
+  },
+  {
+    "Name": "DIST_SirenCircle",
+    "DistrictName": "Siren Circle",
+    "Blurb": "Patrolled by the Department of Public Safety, all three of them."
+  },
+  {
+    "Name": "DIST_CharterHeights",
+    "DistrictName": "Charter Heights",
+    "Blurb": "Zoned per the original charter, still technically binding."
+  },
+  {
+    "Name": "DIST_BallotByway",
+    "DistrictName": "Ballot Byway",
+    "Blurb": "Most ballots cast here were never delivered. Recount pending."
+  },
+  {
+    "Name": "DIST_BridgeViewWay",
+    "DistrictName": "Bridge View Way",
+    "Blurb": "Offers a clear view of the debris field and the Bridge Fund balance."
+  },
+  {
+    "Name": "DIST_CensusCourt",
+    "DistrictName": "Census Court",
+    "Blurb": "Population listed as approximate. Policy has never been revisited."
+  },
+  {
+    "Name": "DIST_RecessGardens",
+    "DistrictName": "Recess Gardens",
+    "Blurb": "Named for the council recess that has lasted since 2004."
+  },
+  {
+    "Name": "DIST_PropertyLine",
+    "DistrictName": "Property Line",
+    "Blurb": "Valued strictly by distance from the bus routes, in both directions."
+  },
+  {
+    "Name": "DIST_MottoMeadows",
+    "DistrictName": "Motto Meadows",
+    "Blurb": "Home of the town motto: You'll Get There Eventually."
+  },
+  {
+    "Name": "DIST_FlinchCorner",
+    "DistrictName": "Flinch Corner",
+    "Blurb": "Residents here have complained exactly three times. A fourth thing followed."
+  },
+  {
+    "Name": "DIST_SightingLane",
+    "DistrictName": "Sighting Lane",
+    "Blurb": "Entries in the Gary Sighting Log are logged but never removed."
+  },
+  {
+    "Name": "DIST_RebuildTerrace",
+    "DistrictName": "Rebuild Terrace",
+    "Blurb": "Rebuilt fourteen times, always on the same footprint, always slightly worse."
+  },
+  {
+    "Name": "DIST_DebrisField",
+    "DistrictName": "Debris Field",
+    "Blurb": "Visible from Lookout Hill on a clear day. Cleanup unscheduled."
+  },
+  {
+    "Name": "DIST_FairgroundsLoop",
+    "DistrictName": "Fairgrounds Loop",
+    "Blurb": "Circles the annual event nobody has confirmed actually happened."
+  },
+  {
+    "Name": "DIST_WaterTowerRoad",
+    "DistrictName": "Water Tower Road",
+    "Blurb": "Graffiti touched up around, never over, since the tower's founding."
+  },
+  {
+    "Name": "DIST_GarysCrossing",
+    "DistrictName": "Gary's Crossing",
+    "Blurb": "Gary has never been seen arriving. Only leaving, usually mid-air."
+  },
+  {
+    "Name": "DIST_SwitchbackRidge",
+    "DistrictName": "Switchback Ridge",
+    "Blurb": "Scenic hill road. Guardrails pending Bridge Fund approval."
+  },
+  {
+    "Name": "DIST_TollgateHollow",
+    "DistrictName": "Tollgate Hollow",
+    "Blurb": "Unstaffed fare booth on the outskirts. Fines still apply, somehow."
+  },
+  {
+    "Name": "DIST_OutskirtAcres",
+    "DistrictName": "Outskirt Acres",
+    "Blurb": "Zoned rural. Bus service remains theoretical."
+  },
+  {
+    "Name": "DIST_BackroadBend",
+    "DistrictName": "Backroad Bend",
+    "Blurb": "Alternate route since the bridge closed. Bridge Fund status: pending."
+  }
+]

@@ -1,0 +1,443 @@
+{
+  "run_at": "2026-08-20T10:45:36",
+  "claude_calls": 4,
+  "call_ceiling": 6,
+  "elapsed_seconds": 325.4,
+  "refine_rounds_used": 1,
+  "pass_score": 7,
+  "char_limit": 18,
+  "zone_distribution": {
+    "urban": 12,
+    "suburban": 10,
+    "rural": 8
+  },
+  "self_reported_char_count_mismatches": [],
+  "calls": [
+    {
+      "call": 1,
+      "label": "generator",
+      "seconds": 98.3,
+      "prompt_chars": 8279,
+      "reply_chars": 4633,
+      "transport": "stdin"
+    },
+    {
+      "call": 2,
+      "label": "evaluator-r0",
+      "seconds": 117.3,
+      "prompt_chars": 13141,
+      "reply_chars": 6645,
+      "transport": "stdin"
+    },
+    {
+      "call": 3,
+      "label": "refiner-r1",
+      "seconds": 65.8,
+      "prompt_chars": 10958,
+      "reply_chars": 820,
+      "transport": "stdin"
+    },
+    {
+      "call": 4,
+      "label": "evaluator-r1",
+      "seconds": 43.9,
+      "prompt_chars": 9329,
+      "reply_chars": 1590,
+      "transport": "stdin"
+    }
+  ],
+  "districts": [
+    {
+      "display_name": "Fareway Commons",
+      "char_count": 15,
+      "zone_type": "urban",
+      "score": 8,
+      "reason": "TONE: reads as a filed municipal name, not a pun played for laughs, and the blurb's 'loudly, per municipal custom' lands the dry civic deadpan hardest by citing procedure instead of chaos.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Transfer Square",
+      "char_count": 15,
+      "zone_type": "urban",
+      "score": 9,
+      "reason": "LORE: directly cites the established charter-on-a-transfer-slip founding fact with no invention added, which is the strongest possible grounding for this rule.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Ledger District",
+      "char_count": 15,
+      "zone_type": "urban",
+      "score": 9,
+      "reason": "TONE: 'a completely different line item' echoes the GDD's own accountant-deadpan phrasing on the repair budget, making this about as boring-on-purpose as the register demands.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Quorum Corner",
+      "char_count": 13,
+      "zone_type": "urban",
+      "score": 9,
+      "reason": "LORE: pulls the specific 'quorum not reached since 2004' council fact verbatim, so it fits Fairweather specifically rather than a generic bureaucracy joke.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Shredder Row",
+      "char_count": 12,
+      "zone_type": "urban",
+      "score": 8,
+      "reason": "LORE: matches the Mayor's Office/Transit Authority shared-shredder detail exactly; TONE stays civic-flat even though 'shredder' has a slight edge of cheek.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Launch Block",
+      "char_count": 12,
+      "zone_type": "urban",
+      "score": 9,
+      "reason": "LORE: directly reuses the GDD's established beat that Fairweather 'offers tax incentives to any business willing to open near a launch zone' — this is the strongest possible lore anchor. TONE: 'Qualifies for... under city code' is flat zoning-memo phrasing, dead center of the municipal deadpan register.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": [
+        {
+          "round": 1,
+          "display_name": "Launch Block",
+          "score": 6,
+          "reason": "TONE: 'Insurance sold separately' reads as ad-slogan cadence rather than municipal deadpan, tipping toward marketing voice on text that should stay systems-flat.",
+          "reason_source": "llm-evaluator"
+        }
+      ]
+    },
+    {
+      "display_name": "Insurance Alley",
+      "char_count": 15,
+      "zone_type": "urban",
+      "score": 8,
+      "reason": "LORE: draws directly on the Economy section's insurance-provider-as-second-employer fact, so it earns its place on that rule specifically.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Pigeon Plaza",
+      "char_count": 12,
+      "zone_type": "urban",
+      "score": 9,
+      "reason": "LORE: the 'flinches on schedule' detail is lifted straight from the unofficial state bird lore, and TONE stays flat despite the inherent absurdity of the image.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Correction Row",
+      "char_count": 14,
+      "zone_type": "urban",
+      "score": 9,
+      "reason": "LORE: ties precisely to the Fairweather Fare-well 'corrections only' detail, a strong specific-to-Fairweather anchor rather than a generic newspaper joke.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Detour Heights",
+      "char_count": 14,
+      "zone_type": "urban",
+      "score": 9,
+      "reason": "LORE: built on the core Fairweather fact that the bridges collapsed; 'Still filed as temporary' echoes the GDD's established running gag of things staying administratively unresolved forever (cf. the Bridge Fund being 'almost fully funded for eleven consecutive years'). TONE: bureaucratic filing-status language, no slang, lands the deadpan register cleanly.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": [
+        {
+          "round": 1,
+          "display_name": "Detour Heights",
+          "score": 6,
+          "reason": "LORE: 'the original road is undocumented' is not sourced anywhere in the GDD material, so this invents a road-history detail rather than drawing on established lore.",
+          "reason_source": "llm-evaluator"
+        }
+      ]
+    },
+    {
+      "display_name": "Overpass Court",
+      "char_count": 14,
+      "zone_type": "urban",
+      "score": 8,
+      "reason": "LORE: 'catalogued in the debris field' correctly reuses the debris field from the Lookout Hill lore, but 'ravine' is a geographic detail not present anywhere in the GDD material — a minor invented-lore stretch rather than a contradiction, which is why this lands a notch below the others. TONE: 'Once bridged... Now catalogued' is clinical inventory language, solidly in the deadpan register.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": [
+        {
+          "round": 1,
+          "display_name": "Overpass Court",
+          "score": 6,
+          "reason": "LORE: implying a still-standing crossing 'under routine review' isn't established anywhere; the GDD only confirms bridges collapsed, so a surviving overpass is invented rather than sourced.",
+          "reason_source": "llm-evaluator"
+        }
+      ]
+    },
+    {
+      "display_name": "Siren Circle",
+      "char_count": 12,
+      "zone_type": "urban",
+      "score": 8,
+      "reason": "LORE: matches the 'three people and a laminator' Public Safety fact closely enough (siren/patrol framing) to land on specificity to Fairweather rather than generic cop-shop naming.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Charter Heights",
+      "char_count": 15,
+      "zone_type": "suburban",
+      "score": 9,
+      "reason": "LORE: directly reuses the 'still technically binding' charter fact from Founding, keeping the blurb consistent with sourced material.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Ballot Byway",
+      "char_count": 12,
+      "zone_type": "suburban",
+      "score": 9,
+      "reason": "LORE: 'recount pending' extends the undelivered-ballots founding fact without contradicting it, and TONE keeps the joke in the implication rather than the phrasing.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Bridge View Way",
+      "char_count": 15,
+      "zone_type": "suburban",
+      "score": 7,
+      "reason": "LORE: the debris-field view matches Lookout Hill's established sightline, but 'a clear view of...the Bridge Fund balance' stretches a financial ledger stat into a visual landmark, which isn't how the GDD frames it.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Census Court",
+      "char_count": 12,
+      "zone_type": "suburban",
+      "score": 9,
+      "reason": "LORE: restates the 'population is approximate, policy never revisited' fact almost verbatim, a clean fit to sourced material.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Recess Gardens",
+      "char_count": 14,
+      "zone_type": "suburban",
+      "score": 7,
+      "reason": "TONE: 'Recess' doubles as a school-yard pun against the intended council-recess meaning, a bit of wordplay that edges toward cute rather than pure deadpan, though the blurb pulls it back to the 2004 quorum fact.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Property Line",
+      "char_count": 13,
+      "zone_type": "suburban",
+      "score": 8,
+      "reason": "LORE: matches the 'distance from bus routes, in both directions' property-value fact precisely, landing hardest on specificity to Fairweather.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Motto Meadows",
+      "char_count": 13,
+      "zone_type": "suburban",
+      "score": 9,
+      "reason": "LORE: quotes the town motto directly from Founding lore with no embellishment, about as safe a lore anchor as this set gets.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Flinch Corner",
+      "char_count": 13,
+      "zone_type": "suburban",
+      "score": 7,
+      "reason": "TONE: the 'three complaints, fourth thing' local legend is sourced correctly, but naming a district after an emotional reaction ('Flinch') leans slightly whimsical rather than the bureaucratic-noun pattern of the deadpan register.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Sighting Lane",
+      "char_count": 13,
+      "zone_type": "suburban",
+      "score": 8,
+      "reason": "LORE: the never-removed Gary Sighting Log entry is pulled directly from the Gary section, a strong specific-to-Fairweather reference.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Rebuild Terrace",
+      "char_count": 15,
+      "zone_type": "suburban",
+      "score": 9,
+      "reason": "LORE: 'fourteen times, same footprint, slightly worse' is quoted almost exactly from Founding, a tight fit to sourced material.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Debris Field",
+      "char_count": 12,
+      "zone_type": "rural",
+      "score": 8,
+      "reason": "LORE: matches the Lookout Hill/debris-field geography fact directly; TONE stays flat since the name is just the literal noun, no joke stapled on.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Fairgrounds Loop",
+      "char_count": 16,
+      "zone_type": "rural",
+      "score": 9,
+      "reason": "LORE: 'nobody has confirmed actually happened' restates the Fairgrounds fact precisely, landing hardest on fit-to-source.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Water Tower Road",
+      "char_count": 16,
+      "zone_type": "rural",
+      "score": 9,
+      "reason": "LORE: 'touched up around, never over' is a direct lift from the landmark description, keeping blurb and sourced lore fully consistent.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Gary's Crossing",
+      "char_count": 15,
+      "zone_type": "rural",
+      "score": 9,
+      "reason": "LORE: 'never seen arriving, only leaving, usually mid-air' matches the Gary lore exactly and even echoes the launch-zone premise, the strongest lore lock in this set.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Switchback Ridge",
+      "char_count": 16,
+      "zone_type": "rural",
+      "score": 8,
+      "reason": "LORE: 'guardrails pending Bridge Fund approval' correctly uses the perpetually-unfunded Bridge Fund fact rather than inventing new budget lore.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Tollgate Hollow",
+      "char_count": 15,
+      "zone_type": "rural",
+      "score": 8,
+      "reason": "TONE: 'fines still apply, somehow' delivers the joke through flat bureaucratic shrug rather than a punchline, which is exactly the deadpan-implication rule at work.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Outskirt Acres",
+      "char_count": 14,
+      "zone_type": "rural",
+      "score": 7,
+      "reason": "LORE: 'bus service remains theoretical' fits the general Fairweather transit-chaos vibe but doesn't tie to any specific sourced fact, making it generically-consistent rather than sourced.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Backroad Bend",
+      "char_count": 13,
+      "zone_type": "rural",
+      "score": 9,
+      "reason": "LORE: 'Bridge Fund status: pending' is a direct, on-model callback to the GDD's Bridge Fund lore and its joke that funding never resolves. TONE: the clipped 'status: pending' reads like a literal status field on a civic form, exactly the flat register the brief calls for.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": [
+        {
+          "round": 1,
+          "display_name": "Backroad Bend",
+          "score": 6,
+          "reason": "LORE: 'no documented original route' is an invented history detail not present anywhere in the GDD material, the same gap that dings Detour Heights.",
+          "reason_source": "llm-evaluator"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "Name": "DIST_ProjectilePark",
+    "DistrictName": "Projectile Park",
+    "Blurb": "Reopened after the incident. The incident remains unspecified in city records."
+  },
+  {
+    "Name": "DIST_LostShoeDistrict",
+    "DistrictName": "Lost Shoe District",
+    "Blurb": "Unclaimed footwear is logged, shelved, and never claimed."
+  },
+  {
+    "Name": "DIST_FareDodgerRow",
+    "DistrictName": "Fare Dodger Row",
+    "Blurb": "Fine revenue collected here funds repairs elsewhere in town."
+  },
+  {
+    "Name": "DIST_ShredderSquare",
+    "DistrictName": "Shredder Square",
+    "Blurb": "Named for the Mayor's Office equipment. Records agree only with themselves."
+  },
+  {
+    "Name": "DIST_QuorumCorner",
+    "DistrictName": "Quorum Corner",
+    "Blurb": "Council has not reached quorum here since 2004."
+  },
+  {
+    "Name": "DIST_TransferSlipRow",
+    "DistrictName": "Transfer Slip Row",
+    "Blurb": "The original charter was written here. It is still technically binding."
+  },
+  {
+    "Name": "DIST_InsuranceBlock",
+    "DistrictName": "Insurance Block",
+    "Blurb": "Zoned, signed, and fully liable, per Fairweather Ave policy."
+  },
+  {
+    "Name": "DIST_LedgerLane",
+    "DistrictName": "Ledger Lane",
+    "Blurb": "Property values here are set by distance from the bus route, both ways."
+  },
+  {
+    "Name": "DIST_CorrectionRow",
+    "DistrictName": "Correction Row",
+    "Blurb": "Home of the paper that only publishes corrections."
+  },
+  {
+    "Name": "DIST_BroadcastCorner",
+    "DistrictName": "Broadcast Corner",
+    "Blurb": "The emergency system and the fare reminder share one speaker."
+  },
+  {
+    "Name": "DIST_CharterBlock",
+    "DistrictName": "Charter Block",
+    "Blurb": "Founding document: a bus transfer slip. Still enforced as written."
+  },
+  {
+    "Name": "DIST_LaminatorRow",
+    "DistrictName": "Laminator Row",
+    "Blurb": "Public Safety operates from the second door and a laminator."
+  },
+  {
+    "Name": "DIST_GarysCrossing",
+    "DistrictName": "Gary's Crossing",
+    "Blurb": "Sighting Log entries cluster within two blocks of this corner."
+  },
+  {
+    "Name": "DIST_PigeonFlinchWay",
+    "DistrictName": "Pigeon Flinch Way",
+    "Blurb": "Local pigeons flinch on a schedule, same as the buses."
+  },
+  {
+    "Name": "DIST_CensusEstates",
+    "DistrictName": "Census Estates",
+    "Blurb": "Population here is listed as approximate, per city policy."
+  },
+  {
+    "Name": "DIST_BallotHeights",
+    "DistrictName": "Ballot Heights",
+    "Blurb": "Most ballots from the 1962 vote were never delivered here."
+  },
+  {
+    "Name": "DIST_JuryDutyCourt",
+    "DistrictName": "Jury Duty Court",
+    "Blurb": "Jury duty is administered by whichever bus you happen to board."
+  },
+  {
+    "Name": "DIST_OverlookTerrace",
+    "DistrictName": "Overlook Terrace",
+    "Blurb": "A quiet residential edge with a partial view of the debris field."
+  },
+  {
+    "Name": "DIST_LoudDisputeLane",
+    "DistrictName": "Loud Dispute Lane",
+    "Blurb": "Fairweather residents settle disputes loudly, and on a moving vehicle."
+  },
+  {
+    "Name": "DIST_PropertyCourt",
+    "DistrictName": "Property Court",
+    "Blurb": "Assessed value drops the further you get from the route."
+  },
+  {
+    "Name": "DIST_LiabilityLane",
+    "DistrictName": "Liability Lane",
+    "Blurb": "Fairweather Ave: main road, insurance liability, and unofficial go-kart track — filed here under the second designation."
+  },
+  {
+    "Name": "DIST_SpeakerPostCourt",
+    "DistrictName": "Speaker Post Court",
+    "Blurb": "PA announcements here cover fares, fines, and weather, in that order."
+  },
+  {
+    "Name": "DIST_LookoutHill",
+    "DistrictName": "Lookout Hill",
+    "Blurb": "Scenic view of the town and, on clear days, the debris field."
+  },
+  {
+    "Name": "DIST_DebrisFieldRoad",
+    "DistrictName": "Debris Field Road",
+    "Blurb": "Cataloged, cordoned, and never actually cleared."
+  },
+  {
+    "Name": "DIST_WaterTowerBend",
+    "DistrictName": "Water Tower Bend",
+    "Blurb": "Graffiti touched up around, never over, since the town's founding."
+  },
+  {
+    "Name": "DIST_FairgroundsLoop",
+    "DistrictName": "Fairgrounds Loop",
+    "Blurb": "Hosts one event a year. Attendance has never been confirmed."
+  },
+  {
+    "Name": "DIST_BridgeFundRidge",
+    "DistrictName": "Bridge Fund Ridge",
+    "Blurb": "Overlooks the collapsed bridge the Fund has almost finished funding."
+  },
+  {
+    "Name": "DIST_SwitchbackRoute",
+    "DistrictName": "Switchback Route",
+    "Blurb": "Fourteen rebuilds, same footprint, slightly worse each time."
+  },
+  {
+    "Name": "DIST_GravelShoulder",
+    "DistrictName": "Gravel Shoulder",
+    "Blurb": "Unofficial parking, unofficial signage, official fines."
+  },
+  {
+    "Name": "DIST_MidAirMeadow",
+    "DistrictName": "Mid Air Meadow",
+    "Blurb": "Gary is rarely seen arriving. Departures are a different matter."
+  }
+]

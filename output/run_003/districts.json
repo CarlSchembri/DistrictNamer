@@ -1,0 +1,242 @@
+[
+  {
+    "district_id": "DIST_FarewayCommons",
+    "display_name": "Fareway Commons",
+    "char_count": 15,
+    "volume_tag": "District.FarewayCommons",
+    "zone_type": "urban",
+    "blurb": "Fare disputes are settled here, loudly, per municipal custom."
+  },
+  {
+    "district_id": "DIST_TransferSquare",
+    "display_name": "Transfer Square",
+    "char_count": 15,
+    "volume_tag": "District.TransferSquare",
+    "zone_type": "urban",
+    "blurb": "Named for the transfer slip the original town charter was written on."
+  },
+  {
+    "district_id": "DIST_LedgerDistrict",
+    "display_name": "Ledger District",
+    "char_count": 15,
+    "volume_tag": "District.LedgerDistrict",
+    "zone_type": "urban",
+    "blurb": "Home to the repair budget, a completely different line item from bridges."
+  },
+  {
+    "district_id": "DIST_QuorumCorner",
+    "display_name": "Quorum Corner",
+    "char_count": 13,
+    "volume_tag": "District.QuorumCorner",
+    "zone_type": "urban",
+    "blurb": "Site of monthly council meetings. Quorum last recorded in 2004."
+  },
+  {
+    "district_id": "DIST_ShredderRow",
+    "display_name": "Shredder Row",
+    "char_count": 12,
+    "volume_tag": "District.ShredderRow",
+    "zone_type": "urban",
+    "blurb": "Shared by the Mayor's Office and the Transit Authority. And the shredder."
+  },
+  {
+    "district_id": "DIST_LaunchBlock",
+    "display_name": "Launch Block",
+    "char_count": 12,
+    "volume_tag": "District.LaunchBlock",
+    "zone_type": "urban",
+    "blurb": "Qualifies for the launch-zone tax incentive under city code."
+  },
+  {
+    "district_id": "DIST_InsuranceAlley",
+    "display_name": "Insurance Alley",
+    "char_count": 15,
+    "volume_tag": "District.InsuranceAlley",
+    "zone_type": "urban",
+    "blurb": "Home of the bus company's insurance provider, the town's second employer."
+  },
+  {
+    "district_id": "DIST_PigeonPlaza",
+    "display_name": "Pigeon Plaza",
+    "char_count": 12,
+    "volume_tag": "District.PigeonPlaza",
+    "zone_type": "urban",
+    "blurb": "Roosting site of the town's unofficial state bird. Flinches on schedule."
+  },
+  {
+    "district_id": "DIST_CorrectionRow",
+    "display_name": "Correction Row",
+    "char_count": 14,
+    "volume_tag": "District.CorrectionRow",
+    "zone_type": "urban",
+    "blurb": "Printing address of the Fairweather Fare-well. Corrections only."
+  },
+  {
+    "district_id": "DIST_DetourHeights",
+    "display_name": "Detour Heights",
+    "char_count": 14,
+    "volume_tag": "District.DetourHeights",
+    "zone_type": "urban",
+    "blurb": "Marked for detour since the bridge collapsed. Still filed as temporary."
+  },
+  {
+    "district_id": "DIST_OverpassCourt",
+    "display_name": "Overpass Court",
+    "char_count": 14,
+    "volume_tag": "District.OverpassCourt",
+    "zone_type": "urban",
+    "blurb": "Once bridged the ravine. Now catalogued in the debris field."
+  },
+  {
+    "district_id": "DIST_SirenCircle",
+    "display_name": "Siren Circle",
+    "char_count": 12,
+    "volume_tag": "District.SirenCircle",
+    "zone_type": "urban",
+    "blurb": "Patrolled by the Department of Public Safety, all three of them."
+  },
+  {
+    "district_id": "DIST_CharterHeights",
+    "display_name": "Charter Heights",
+    "char_count": 15,
+    "volume_tag": "District.CharterHeights",
+    "zone_type": "suburban",
+    "blurb": "Zoned per the original charter, still technically binding."
+  },
+  {
+    "district_id": "DIST_BallotByway",
+    "display_name": "Ballot Byway",
+    "char_count": 12,
+    "volume_tag": "District.BallotByway",
+    "zone_type": "suburban",
+    "blurb": "Most ballots cast here were never delivered. Recount pending."
+  },
+  {
+    "district_id": "DIST_BridgeViewWay",
+    "display_name": "Bridge View Way",
+    "char_count": 15,
+    "volume_tag": "District.BridgeViewWay",
+    "zone_type": "suburban",
+    "blurb": "Offers a clear view of the debris field and the Bridge Fund balance."
+  },
+  {
+    "district_id": "DIST_CensusCourt",
+    "display_name": "Census Court",
+    "char_count": 12,
+    "volume_tag": "District.CensusCourt",
+    "zone_type": "suburban",
+    "blurb": "Population listed as approximate. Policy has never been revisited."
+  },
+  {
+    "district_id": "DIST_RecessGardens",
+    "display_name": "Recess Gardens",
+    "char_count": 14,
+    "volume_tag": "District.RecessGardens",
+    "zone_type": "suburban",
+    "blurb": "Named for the council recess that has lasted since 2004."
+  },
+  {
+    "district_id": "DIST_PropertyLine",
+    "display_name": "Property Line",
+    "char_count": 13,
+    "volume_tag": "District.PropertyLine",
+    "zone_type": "suburban",
+    "blurb": "Valued strictly by distance from the bus routes, in both directions."
+  },
+  {
+    "district_id": "DIST_MottoMeadows",
+    "display_name": "Motto Meadows",
+    "char_count": 13,
+    "volume_tag": "District.MottoMeadows",
+    "zone_type": "suburban",
+    "blurb": "Home of the town motto: You'll Get There Eventually."
+  },
+  {
+    "district_id": "DIST_FlinchCorner",
+    "display_name": "Flinch Corner",
+    "char_count": 13,
+    "volume_tag": "District.FlinchCorner",
+    "zone_type": "suburban",
+    "blurb": "Residents here have complained exactly three times. A fourth thing followed."
+  },
+  {
+    "district_id": "DIST_SightingLane",
+    "display_name": "Sighting Lane",
+    "char_count": 13,
+    "volume_tag": "District.SightingLane",
+    "zone_type": "suburban",
+    "blurb": "Entries in the Gary Sighting Log are logged but never removed."
+  },
+  {
+    "district_id": "DIST_RebuildTerrace",
+    "display_name": "Rebuild Terrace",
+    "char_count": 15,
+    "volume_tag": "District.RebuildTerrace",
+    "zone_type": "suburban",
+    "blurb": "Rebuilt fourteen times, always on the same footprint, always slightly worse."
+  },
+  {
+    "district_id": "DIST_DebrisField",
+    "display_name": "Debris Field",
+    "char_count": 12,
+    "volume_tag": "District.DebrisField",
+    "zone_type": "rural",
+    "blurb": "Visible from Lookout Hill on a clear day. Cleanup unscheduled."
+  },
+  {
+    "district_id": "DIST_FairgroundsLoop",
+    "display_name": "Fairgrounds Loop",
+    "char_count": 16,
+    "volume_tag": "District.FairgroundsLoop",
+    "zone_type": "rural",
+    "blurb": "Circles the annual event nobody has confirmed actually happened."
+  },
+  {
+    "district_id": "DIST_WaterTowerRoad",
+    "display_name": "Water Tower Road",
+    "char_count": 16,
+    "volume_tag": "District.WaterTowerRoad",
+    "zone_type": "rural",
+    "blurb": "Graffiti touched up around, never over, since the tower's founding."
+  },
+  {
+    "district_id": "DIST_GarysCrossing",
+    "display_name": "Gary's Crossing",
+    "char_count": 15,
+    "volume_tag": "District.GarysCrossing",
+    "zone_type": "rural",
+    "blurb": "Gary has never been seen arriving. Only leaving, usually mid-air."
+  },
+  {
+    "district_id": "DIST_SwitchbackRidge",
+    "display_name": "Switchback Ridge",
+    "char_count": 16,
+    "volume_tag": "District.SwitchbackRidge",
+    "zone_type": "rural",
+    "blurb": "Scenic hill road. Guardrails pending Bridge Fund approval."
+  },
+  {
+    "district_id": "DIST_TollgateHollow",
+    "display_name": "Tollgate Hollow",
+    "char_count": 15,
+    "volume_tag": "District.TollgateHollow",
+    "zone_type": "rural",
+    "blurb": "Unstaffed fare booth on the outskirts. Fines still apply, somehow."
+  },
+  {
+    "district_id": "DIST_OutskirtAcres",
+    "display_name": "Outskirt Acres",
+    "char_count": 14,
+    "volume_tag": "District.OutskirtAcres",
+    "zone_type": "rural",
+    "blurb": "Zoned rural. Bus service remains theoretical."
+  },
+  {
+    "district_id": "DIST_BackroadBend",
+    "display_name": "Backroad Bend",
+    "char_count": 13,
+    "volume_tag": "District.BackroadBend",
+    "zone_type": "rural",
+    "blurb": "Alternate route since the bridge closed. Bridge Fund status: pending."
+  }
+]

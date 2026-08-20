@@ -1,0 +1,31 @@
+district_id,display_name,char_count,volume_tag,zone_type,blurb
+DIST_ProjectilePark,Projectile Park,15,District.ProjectilePark,urban,Filed under recreational infrastructure; insurance disagrees.
+DIST_LostShoeDistrict,Lost Shoe District,18,District.LostShoeDistrict,urban,"One shoe recovered per shift, on average. Ownership disputed."
+DIST_FareDisputeRow,Fare Dispute Row,16,District.FareDisputeRow,urban,"Settled loudly, and on a moving vehicle, per local custom."
+DIST_QuorumSquare,Quorum Square,13,District.QuorumSquare,urban,"Named in 2004, the last year the council reached quorum."
+DIST_TransferAlley,Transfer Alley,14,District.TransferAlley,urban,"Zoned under the original charter, itself a bus transfer slip."
+DIST_LaminatorBlock,Laminator Block,15,District.LaminatorBlock,urban,"Home to Public Safety: three staff, one laminator."
+DIST_InsuranceRow,Insurance Row,13,District.InsuranceRow,urban,Fairweather Ave's shoulder. Liability begins at the curb.
+DIST_LaunchZoneAlley,Launch Zone Alley,17,District.LaunchZoneAlley,urban,Tax incentives available for businesses opening nearby.
+DIST_BallotBoxCourt,Ballot Box Court,16,District.BallotBoxCourt,urban,"Most ballots here were never delivered, per municipal record."
+DIST_CharterBlock,Charter Block,13,District.CharterBlock,urban,"Binding since 1962, written on a bus transfer slip."
+DIST_PigeonFlinchRow,Pigeon Flinch Row,17,District.PigeonFlinchRow,urban,Home to the unofficial state bird. It flinches on schedule.
+DIST_ShredderCorner,Shredder Corner,15,District.ShredderCorner,urban,"Shared budget, shared building, shared shredder. Ask twice."
+DIST_BridgeFundCourt,Bridge Fund Court,17,District.BridgeFundCourt,suburban,"Almost fully funded, for the eleventh consecutive year."
+DIST_GaryCrossing,Gary Crossing,13,District.GaryCrossing,suburban,"Don't run, don't stare, don't wave. Signage pending replacement."
+DIST_BusStopHeights,Bus Stop Heights,16,District.BusStopHeights,suburban,Property values here rise with distance from the route.
+DIST_RepairBudgetLane,Repair Budget Lane,18,District.RepairBudgetLane,suburban,"A completely different line item from the Bridge Fund, allegedly."
+DIST_PropertyLine,Property Line,13,District.PropertyLine,suburban,"Surveyed once, in 1962, and never revisited since."
+DIST_FinePrintHeights,Fine Print Heights,18,District.FinePrintHeights,suburban,Read carefully before boarding. Corrections issued weekly.
+DIST_JuryDutyTerrace,Jury Duty Terrace,17,District.JuryDutyTerrace,suburban,Selection determined by whichever bus you happen to board.
+DIST_ComplaintCorner,Complaint Corner,16,District.ComplaintCorner,suburban,Complain three times here; a fourth issue is guaranteed.
+DIST_FlinchHeights,Flinch Heights,14,District.FlinchHeights,suburban,Elevated view of the pigeon that flinches on schedule.
+DIST_MottoTerrace,Motto Terrace,13,District.MottoTerrace,suburban,You'll get there eventually. Eventually is not scheduled.
+DIST_LookoutHill,Lookout Hill,12,District.LookoutHill,rural,"Scenic view of the town and, on clear days, the debris field."
+DIST_DebrisFieldRoad,Debris Field Road,17,District.DebrisFieldRoad,rural,"Access road only. Cleanup remains a line item, not a plan."
+DIST_FairgroundsLoop,Fairgrounds Loop,16,District.FairgroundsLoop,rural,"Hosts one event a year, which nobody can confirm occurred."
+DIST_WaterTowerBend,Water Tower Bend,16,District.WaterTowerBend,rural,"Paint touched up around the graffiti, never over it."
+DIST_FourteenthRebuild,Fourteenth Rebuild,18,District.FourteenthRebuild,rural,"Same footprint as the last thirteen. Slightly worse, on schedule."
+DIST_FootprintRidge,Footprint Ridge,15,District.FootprintRidge,rural,"Marks where the town has stood, rebuilt, and stood again."
+DIST_ApproximateAcres,Approximate Acres,17,District.ApproximateAcres,rural,Population listed as approximate. Policy never revisited.
+DIST_SignalLossRidge,Signal Loss Ridge,17,District.SignalLossRidge,rural,Dispatch radio cuts out here. The PA system does not.

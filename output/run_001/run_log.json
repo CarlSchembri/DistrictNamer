@@ -1,0 +1,450 @@
+{
+  "run_at": "2026-08-20T08:49:59",
+  "claude_calls": 6,
+  "call_ceiling": 6,
+  "elapsed_seconds": 398.4,
+  "refine_rounds_used": 2,
+  "pass_score": 7,
+  "char_limit": 18,
+  "zone_distribution": {
+    "urban": 12,
+    "suburban": 10,
+    "rural": 8
+  },
+  "self_reported_char_count_mismatches": [],
+  "calls": [
+    {
+      "call": 1,
+      "label": "generator",
+      "seconds": 99.1,
+      "prompt_chars": 8279,
+      "reply_chars": 4327,
+      "transport": "stdin"
+    },
+    {
+      "call": 2,
+      "label": "evaluator-r0",
+      "seconds": 128.7,
+      "prompt_chars": 13074,
+      "reply_chars": 7778,
+      "transport": "stdin"
+    },
+    {
+      "call": 3,
+      "label": "refiner-r1",
+      "seconds": 59.9,
+      "prompt_chars": 10607,
+      "reply_chars": 460,
+      "transport": "stdin"
+    },
+    {
+      "call": 4,
+      "label": "evaluator-r1",
+      "seconds": 40.7,
+      "prompt_chars": 9052,
+      "reply_chars": 1032,
+      "transport": "stdin"
+    },
+    {
+      "call": 5,
+      "label": "refiner-r2",
+      "seconds": 37.4,
+      "prompt_chars": 10335,
+      "reply_chars": 247,
+      "transport": "stdin"
+    },
+    {
+      "call": 6,
+      "label": "evaluator-r2",
+      "seconds": 32.6,
+      "prompt_chars": 8952,
+      "reply_chars": 473,
+      "transport": "stdin"
+    }
+  ],
+  "districts": [
+    {
+      "display_name": "Projectile Park",
+      "char_count": 15,
+      "zone_type": "urban",
+      "score": 10,
+      "reason": "TONE: this is the GDD's own worked example of dry civic deadpan, the joke lives entirely in what's left unspecified. LORE: it needs no external anchor, it is the anchor.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Lost Shoe District",
+      "char_count": 18,
+      "zone_type": "urban",
+      "score": 10,
+      "reason": "TONE: also a GDD reference example, flat lost-and-found bureaucracy with no punchline added. LORE: fits the paperwork-normalizes-chaos culture of the Transit Authority without inventing anything new.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Fare Dodger Row",
+      "char_count": 15,
+      "zone_type": "urban",
+      "score": 9,
+      "reason": "LORE: extends 'the local economy runs on fares, fines, and finding your car afterward' directly. TONE: 'funds repairs elsewhere in town' reads like an accounting footnote, not a joke.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Shredder Square",
+      "char_count": 15,
+      "zone_type": "urban",
+      "score": 9,
+      "reason": "LORE: pulled straight from 'the Mayor's Office and the Transit Authority share a building, a budget, and a shredder.' TONE: naming a square after office equipment and deadpanning 'Records agree only with themselves' is exactly the flat-bureaucrat register the brief wants.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Quorum Corner",
+      "char_count": 13,
+      "zone_type": "urban",
+      "score": 9,
+      "reason": "LORE: directly cites 'quorum has not been reached since 2004' from the council lore. TONE: stated as a procedural fact with zero comic lean.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Transfer Slip Row",
+      "char_count": 17,
+      "zone_type": "urban",
+      "score": 8,
+      "reason": "LORE: draws on 'the original town charter was written on a bus transfer slip' verbatim. TONE: 'still technically binding' is legalistic deadpan, no wink.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Insurance Block",
+      "char_count": 15,
+      "zone_type": "urban",
+      "score": 8,
+      "reason": "LORE: ties to Fairweather Ave being 'the town's main road, insurance liability, and unofficial go-kart track.' TONE: reads like a zoning notice, lands hardest on the municipal-deadpan rule.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Ledger Lane",
+      "char_count": 11,
+      "zone_type": "urban",
+      "score": 8,
+      "reason": "LORE: matches 'property values in Fairweather are calculated based on distance from the bus routes, in both directions' exactly. TONE: flat assessor's-office phrasing, no embellishment.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Correction Row",
+      "char_count": 14,
+      "zone_type": "urban",
+      "score": 9,
+      "reason": "LORE: 'The Fairweather Fare-well, only publishes corrections' is lifted directly. TONE: describing a paper's entire output as one flat fact is the deadpan-implication joke working as designed.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Broadcast Corner",
+      "char_count": 16,
+      "zone_type": "urban",
+      "score": 8,
+      "reason": "LORE: 'the same PA system used for fare reminders' for emergency broadcast is a direct citation. TONE: stated as infrastructure fact, not played for laughs.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Charter Block",
+      "char_count": 13,
+      "zone_type": "urban",
+      "score": 8,
+      "reason": "LORE: same charter/transfer-slip source material as Transfer Slip Row, viewed from the block instead of the slip - still a direct citation, not invention. TONE: dry, legalistic, matches register.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Laminator Row",
+      "char_count": 13,
+      "zone_type": "urban",
+      "score": 9,
+      "reason": "LORE: 'the Department of Public Safety is three people and a laminator' is quoted almost exactly. TONE: naming a street after a laminator and saying nothing more is the flattest, strongest version of the implied-chaos joke in this batch.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Gary's Crossing",
+      "char_count": 15,
+      "zone_type": "suburban",
+      "score": 8,
+      "reason": "LORE: references the 'Gary Sighting Log,' an established cryptid-adjacent institution, with permitted apostrophe use. TONE: logs the fact instead of hyping the cryptid angle, stays deadpan.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Pigeon Flinch Way",
+      "char_count": 17,
+      "zone_type": "suburban",
+      "score": 7,
+      "reason": "LORE: near-verbatim from 'the unofficial state bird is a pigeon that has learned to flinch on schedule.' TONE: 'Flinch Way' tips toward cute wordplay rather than flat municipal phrasing - closer to the wackiness line than the top-scoring entries, though it doesn't cross into slang.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Census Estates",
+      "char_count": 14,
+      "zone_type": "suburban",
+      "score": 9,
+      "reason": "LORE: 'the town's population as \"approximate,\" a policy that has never been revisited' is cited directly. TONE: pairing bureaucratic vagueness with the real-estate word 'Estates' is dry civic deadpan at its best.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Ballot Heights",
+      "char_count": 14,
+      "zone_type": "suburban",
+      "score": 8,
+      "reason": "LORE: 'most ballots were never delivered' from the founding-vote lore is a direct hit. TONE: states the fact flatly, no added flourish.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Jury Duty Court",
+      "char_count": 15,
+      "zone_type": "suburban",
+      "score": 8,
+      "reason": "LORE: 'jury duty in Fairweather is administered by whichever bus you happen to be on' is quoted near-exactly. TONE: procedural naming, deadpan delivery.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Overlook Terrace",
+      "char_count": 16,
+      "zone_type": "suburban",
+      "score": 7,
+      "reason": "LORE: the blurb leans on the debris field, an established landmark, but the name itself doesn't cite a specific institution or bit the way most others do - it rides adjacent to Lookout Hill without naming it, the thinnest lore anchor in the batch. TONE: still flat and unremarkable, no slippage there.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Loud Dispute Lane",
+      "char_count": 17,
+      "zone_type": "suburban",
+      "score": 9,
+      "reason": "LORE: lands hardest here — it's a near-direct pull from the established Culture & Daily Life line ('Fairweather residents settle disputes... loudly, and on a moving vehicle'), so it's grounded in real GDD material rather than invented lore. TONE: 'Lane' plus the flat noun phrase reads as a street sign a municipal planner would actually post, no slang or wink to the player.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": [
+        {
+          "round": 1,
+          "display_name": "Departure Circle",
+          "score": 6,
+          "reason": "LORE: the blurb (disputes settled loudly on a moving vehicle) is real lore, but it doesn't connect to what 'Departure' promises - the name reads as literal bus departures while the blurb delivers an unrelated lore beat, so name and blurb are inconsistent with each other rather than reinforcing.",
+          "reason_source": "llm-evaluator"
+        }
+      ]
+    },
+    {
+      "display_name": "Property Court",
+      "char_count": 14,
+      "zone_type": "suburban",
+      "score": 8,
+      "reason": "LORE: matches 'property values... distance from the bus routes' directly. TONE: flat assessor's-note phrasing, no comic escalation.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Liability Lane",
+      "char_count": 14,
+      "zone_type": "suburban",
+      "score": 9,
+      "reason": "LORE: directly derived from the established Fairweather Ave line ('main road, insurance liability, and unofficial go-kart track') and the blurb explicitly files it under that lore rather than inventing anything new. TONE: reads as a bureaucratic filing designation ('the second designation'), flat and matter-of-fact, no slang or wink-to-camera — lands squarely in municipal deadpan alongside 'Projectile Park'.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": [
+        {
+          "round": 1,
+          "display_name": "Laundry Line Row",
+          "score": 4,
+          "reason": "LORE: hung laundry appears nowhere in the GDD material - this is invented flavor, not a citation, and the closest lore tie ('hung schedules') is bolted on rather than load-bearing, which is the banned invented-lore case. TONE: 'hung wash and hung schedules' is a pun reaching for cleverness, exactly the trying-too-hard register the brief warns against.",
+          "reason_source": "llm-evaluator"
+        },
+        {
+          "round": 2,
+          "display_name": "Kart Track Row",
+          "score": 6,
+          "reason": "TONE: 'Kart' is the informal, gamer-facing spelling of go-kart (as opposed to the GDD's own phrasing 'go-kart track'), and paired with 'Track Row' it reads closer to a racing-game venue name than something a Transit Authority clerk would deadpan-label a district — it edges toward the marketing/slapstick register the brief reserves for the Street Namer generator. LORE: still fine, since it correctly traces to the Fairweather Ave 'unofficial go-kart track' line, so it isn't inventing anything.",
+          "reason_source": "llm-evaluator"
+        }
+      ]
+    },
+    {
+      "display_name": "Speaker Post Court",
+      "char_count": 18,
+      "zone_type": "suburban",
+      "score": 8,
+      "reason": "LORE: matches 'PA announcements here cover fares, fines, and weather' closely. TONE: flat procedural listing, no punchline added.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Lookout Hill",
+      "char_count": 12,
+      "zone_type": "rural",
+      "score": 10,
+      "reason": "TONE/LORE: this is a direct restatement of the GDD's own reference example, no drift possible.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Debris Field Road",
+      "char_count": 17,
+      "zone_type": "rural",
+      "score": 9,
+      "reason": "LORE: 'the debris field' is a named landmark in the source material. TONE: 'cataloged, cordoned, and never actually cleared' is a flat status update, not a joke.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Water Tower Bend",
+      "char_count": 16,
+      "zone_type": "rural",
+      "score": 9,
+      "reason": "LORE: 'the old water tower... graffiti touched up around, never over' is quoted closely. TONE: describes a maintenance policy as if filing a work order.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Fairgrounds Loop",
+      "char_count": 16,
+      "zone_type": "rural",
+      "score": 9,
+      "reason": "LORE: 'the Fairgrounds host one event a year, which nobody has been able to confirm actually happened' is a direct hit. TONE: understated, doesn't oversell the mystery.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Bridge Fund Ridge",
+      "char_count": 17,
+      "zone_type": "rural",
+      "score": 9,
+      "reason": "LORE: 'the Bridge Fund has been almost fully funded for eleven consecutive years' is the town's core premise, cited directly. TONE: flat overlook description lets the irony sit unstated, textbook deadpan.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Switchback Route",
+      "char_count": 16,
+      "zone_type": "rural",
+      "score": 8,
+      "reason": "LORE: 'rebuilt fourteen times, always on the same footprint, always slightly worse' is quoted almost exactly. TONE: no comic exaggeration added on top of the fact.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Gravel Shoulder",
+      "char_count": 15,
+      "zone_type": "rural",
+      "score": 7,
+      "reason": "LORE: fines are an established economic pillar, but nothing in the source ties fines specifically to shoulder parking - this is plausible extrapolation rather than a direct citation, the thinnest grounding among the rural entries. TONE: still flat and unremarkable.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    },
+    {
+      "display_name": "Mid Air Meadow",
+      "char_count": 14,
+      "zone_type": "rural",
+      "score": 9,
+      "reason": "LORE: near-verbatim from 'Nobody in Fairweather has ever seen Gary arrive. Only leave. Usually mid-air.' TONE: treats a flying cryptid as a mundane geographic fact, no slapstick embellishment.",
+      "reason_source": "llm-evaluator",
+      "accepted": true,
+      "flagged": false,
+      "format_fails": [],
+      "history": []
+    }
+  ]
+}

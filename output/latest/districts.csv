@@ -1,0 +1,31 @@
+district_id,display_name,char_count,volume_tag,zone_type,blurb
+DIST_FarewayCommons,Fareway Commons,15,District.FarewayCommons,urban,"Fare disputes are settled here, loudly, per municipal custom."
+DIST_TransferSquare,Transfer Square,15,District.TransferSquare,urban,Named for the transfer slip the original town charter was written on.
+DIST_LedgerDistrict,Ledger District,15,District.LedgerDistrict,urban,"Home to the repair budget, a completely different line item from bridges."
+DIST_QuorumCorner,Quorum Corner,13,District.QuorumCorner,urban,Site of monthly council meetings. Quorum last recorded in 2004.
+DIST_ShredderRow,Shredder Row,12,District.ShredderRow,urban,Shared by the Mayor's Office and the Transit Authority. And the shredder.
+DIST_LaunchBlock,Launch Block,12,District.LaunchBlock,urban,Qualifies for the launch-zone tax incentive under city code.
+DIST_InsuranceAlley,Insurance Alley,15,District.InsuranceAlley,urban,"Home of the bus company's insurance provider, the town's second employer."
+DIST_PigeonPlaza,Pigeon Plaza,12,District.PigeonPlaza,urban,Roosting site of the town's unofficial state bird. Flinches on schedule.
+DIST_CorrectionRow,Correction Row,14,District.CorrectionRow,urban,Printing address of the Fairweather Fare-well. Corrections only.
+DIST_DetourHeights,Detour Heights,14,District.DetourHeights,urban,Marked for detour since the bridge collapsed. Still filed as temporary.
+DIST_OverpassCourt,Overpass Court,14,District.OverpassCourt,urban,Once bridged the ravine. Now catalogued in the debris field.
+DIST_SirenCircle,Siren Circle,12,District.SirenCircle,urban,"Patrolled by the Department of Public Safety, all three of them."
+DIST_CharterHeights,Charter Heights,15,District.CharterHeights,suburban,"Zoned per the original charter, still technically binding."
+DIST_BallotByway,Ballot Byway,12,District.BallotByway,suburban,Most ballots cast here were never delivered. Recount pending.
+DIST_BridgeViewWay,Bridge View Way,15,District.BridgeViewWay,suburban,Offers a clear view of the debris field and the Bridge Fund balance.
+DIST_CensusCourt,Census Court,12,District.CensusCourt,suburban,Population listed as approximate. Policy has never been revisited.
+DIST_RecessGardens,Recess Gardens,14,District.RecessGardens,suburban,Named for the council recess that has lasted since 2004.
+DIST_PropertyLine,Property Line,13,District.PropertyLine,suburban,"Valued strictly by distance from the bus routes, in both directions."
+DIST_MottoMeadows,Motto Meadows,13,District.MottoMeadows,suburban,Home of the town motto: You'll Get There Eventually.
+DIST_FlinchCorner,Flinch Corner,13,District.FlinchCorner,suburban,Residents here have complained exactly three times. A fourth thing followed.
+DIST_SightingLane,Sighting Lane,13,District.SightingLane,suburban,Entries in the Gary Sighting Log are logged but never removed.
+DIST_RebuildTerrace,Rebuild Terrace,15,District.RebuildTerrace,suburban,"Rebuilt fourteen times, always on the same footprint, always slightly worse."
+DIST_DebrisField,Debris Field,12,District.DebrisField,rural,Visible from Lookout Hill on a clear day. Cleanup unscheduled.
+DIST_FairgroundsLoop,Fairgrounds Loop,16,District.FairgroundsLoop,rural,Circles the annual event nobody has confirmed actually happened.
+DIST_WaterTowerRoad,Water Tower Road,16,District.WaterTowerRoad,rural,"Graffiti touched up around, never over, since the tower's founding."
+DIST_GarysCrossing,Gary's Crossing,15,District.GarysCrossing,rural,"Gary has never been seen arriving. Only leaving, usually mid-air."
+DIST_SwitchbackRidge,Switchback Ridge,16,District.SwitchbackRidge,rural,Scenic hill road. Guardrails pending Bridge Fund approval.
+DIST_TollgateHollow,Tollgate Hollow,15,District.TollgateHollow,rural,"Unstaffed fare booth on the outskirts. Fines still apply, somehow."
+DIST_OutskirtAcres,Outskirt Acres,14,District.OutskirtAcres,rural,Zoned rural. Bus service remains theoretical.
+DIST_BackroadBend,Backroad Bend,13,District.BackroadBend,rural,Alternate route since the bridge closed. Bridge Fund status: pending.

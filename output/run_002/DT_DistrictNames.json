@@ -1,0 +1,152 @@
+[
+  {
+    "Name": "DIST_ProjectilePark",
+    "DistrictName": "Projectile Park",
+    "Blurb": "Filed under recreational infrastructure; insurance disagrees."
+  },
+  {
+    "Name": "DIST_LostShoeDistrict",
+    "DistrictName": "Lost Shoe District",
+    "Blurb": "One shoe recovered per shift, on average. Ownership disputed."
+  },
+  {
+    "Name": "DIST_FareDisputeRow",
+    "DistrictName": "Fare Dispute Row",
+    "Blurb": "Settled loudly, and on a moving vehicle, per local custom."
+  },
+  {
+    "Name": "DIST_QuorumSquare",
+    "DistrictName": "Quorum Square",
+    "Blurb": "Named in 2004, the last year the council reached quorum."
+  },
+  {
+    "Name": "DIST_TransferAlley",
+    "DistrictName": "Transfer Alley",
+    "Blurb": "Zoned under the original charter, itself a bus transfer slip."
+  },
+  {
+    "Name": "DIST_LaminatorBlock",
+    "DistrictName": "Laminator Block",
+    "Blurb": "Home to Public Safety: three staff, one laminator."
+  },
+  {
+    "Name": "DIST_InsuranceRow",
+    "DistrictName": "Insurance Row",
+    "Blurb": "Fairweather Ave's shoulder. Liability begins at the curb."
+  },
+  {
+    "Name": "DIST_LaunchZoneAlley",
+    "DistrictName": "Launch Zone Alley",
+    "Blurb": "Tax incentives available for businesses opening nearby."
+  },
+  {
+    "Name": "DIST_BallotBoxCourt",
+    "DistrictName": "Ballot Box Court",
+    "Blurb": "Most ballots here were never delivered, per municipal record."
+  },
+  {
+    "Name": "DIST_CharterBlock",
+    "DistrictName": "Charter Block",
+    "Blurb": "Binding since 1962, written on a bus transfer slip."
+  },
+  {
+    "Name": "DIST_PigeonFlinchRow",
+    "DistrictName": "Pigeon Flinch Row",
+    "Blurb": "Home to the unofficial state bird. It flinches on schedule."
+  },
+  {
+    "Name": "DIST_ShredderCorner",
+    "DistrictName": "Shredder Corner",
+    "Blurb": "Shared budget, shared building, shared shredder. Ask twice."
+  },
+  {
+    "Name": "DIST_BridgeFundCourt",
+    "DistrictName": "Bridge Fund Court",
+    "Blurb": "Almost fully funded, for the eleventh consecutive year."
+  },
+  {
+    "Name": "DIST_GaryCrossing",
+    "DistrictName": "Gary Crossing",
+    "Blurb": "Don't run, don't stare, don't wave. Signage pending replacement."
+  },
+  {
+    "Name": "DIST_BusStopHeights",
+    "DistrictName": "Bus Stop Heights",
+    "Blurb": "Property values here rise with distance from the route."
+  },
+  {
+    "Name": "DIST_RepairBudgetLane",
+    "DistrictName": "Repair Budget Lane",
+    "Blurb": "A completely different line item from the Bridge Fund, allegedly."
+  },
+  {
+    "Name": "DIST_PropertyLine",
+    "DistrictName": "Property Line",
+    "Blurb": "Surveyed once, in 1962, and never revisited since."
+  },
+  {
+    "Name": "DIST_FinePrintHeights",
+    "DistrictName": "Fine Print Heights",
+    "Blurb": "Read carefully before boarding. Corrections issued weekly."
+  },
+  {
+    "Name": "DIST_JuryDutyTerrace",
+    "DistrictName": "Jury Duty Terrace",
+    "Blurb": "Selection determined by whichever bus you happen to board."
+  },
+  {
+    "Name": "DIST_ComplaintCorner",
+    "DistrictName": "Complaint Corner",
+    "Blurb": "Complain three times here; a fourth issue is guaranteed."
+  },
+  {
+    "Name": "DIST_FlinchHeights",
+    "DistrictName": "Flinch Heights",
+    "Blurb": "Elevated view of the pigeon that flinches on schedule."
+  },
+  {
+    "Name": "DIST_MottoTerrace",
+    "DistrictName": "Motto Terrace",
+    "Blurb": "You'll get there eventually. Eventually is not scheduled."
+  },
+  {
+    "Name": "DIST_LookoutHill",
+    "DistrictName": "Lookout Hill",
+    "Blurb": "Scenic view of the town and, on clear days, the debris field."
+  },
+  {
+    "Name": "DIST_DebrisFieldRoad",
+    "DistrictName": "Debris Field Road",
+    "Blurb": "Access road only. Cleanup remains a line item, not a plan."
+  },
+  {
+    "Name": "DIST_FairgroundsLoop",
+    "DistrictName": "Fairgrounds Loop",
+    "Blurb": "Hosts one event a year, which nobody can confirm occurred."
+  },
+  {
+    "Name": "DIST_WaterTowerBend",
+    "DistrictName": "Water Tower Bend",
+    "Blurb": "Paint touched up around the graffiti, never over it."
+  },
+  {
+    "Name": "DIST_FourteenthRebuild",
+    "DistrictName": "Fourteenth Rebuild",
+    "Blurb": "Same footprint as the last thirteen. Slightly worse, on schedule."
+  },
+  {
+    "Name": "DIST_FootprintRidge",
+    "DistrictName": "Footprint Ridge",
+    "Blurb": "Marks where the town has stood, rebuilt, and stood again."
+  },
+  {
+    "Name": "DIST_ApproximateAcres",
+    "DistrictName": "Approximate Acres",
+    "Blurb": "Population listed as approximate. Policy never revisited."
+  },
+  {
+    "Name": "DIST_SignalLossRidge",
+    "DistrictName": "Signal Loss Ridge",
+    "Blurb": "Dispatch radio cuts out here. The PA system does not."
+  }
+]
